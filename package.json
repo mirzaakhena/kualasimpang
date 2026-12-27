@@ -1,0 +1,1 @@
+{"name":"denah-kuala-simpang","private":true,"type":"module","scripts":{"build":"node build.mjs","test":"node test/cek-denah.mjs"},"dependencies":{"@fontsource-variable/plus-jakarta-sans":"^6.0.1","esbuild":"^0.28.2","three":"^0.188.0"}}

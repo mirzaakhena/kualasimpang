@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="data:,"><title>Denah Perumahan Kampung Dalam, Kuala Simpang</title><style>/*CSS*/</style></head>
+<body>
+<canvas id="kanvas" tabindex="0" aria-label="Model 3D perumahan"></canvas>
+<div id="label" aria-hidden="true"></div>
+<header class="kartu" id="kepala">
+  <h1>Perumahan Kampung Dalam</h1><p>Jl. Ir. H. Juanda Dalam, Kuala Simpang</p>
+  <div class="segmen" id="jumlah" role="group" aria-label="Jumlah kapling"><button data-n="20" aria-pressed="true">20 kapling</button><button data-n="16" aria-pressed="false">16 kapling</button></div>
+  <button class="tautan" id="buka-daftar">Daftar kapling & luas</button>
+</header>
+<div class="kartu" id="opsi">
+  <div class="segmen" id="jam" role="group" aria-label="Waktu"><button data-j="siang" aria-pressed="true">Siang</button><button data-j="sore" aria-pressed="false">Sore</button><button data-j="malam" aria-pressed="false">Malam</button></div>
+  <label><input type="checkbox" id="c-ukuran"> Ukuran</label><label><input type="checkbox" id="c-label" checked> Nomor kapling</label><label><input type="checkbox" id="c-satelit"> Citra satelit</label>
+</div>
+<aside class="kartu" id="panel" hidden></aside>
+<div id="kompas" aria-label="Arah utara"><svg viewBox="0 0 40 40" width="40" height="40"><g id="jarum"><path d="M20 5l5 15h-10z" fill="#e4572e"/><path d="M20 35l5-15h-10z" fill="#b9c2c9"/></g></svg><span>U</span></div>
+<div id="lokasi" hidden></div>
+<div id="takarir" hidden><p></p><div><button id="t-mundur">Sebelumnya</button><button id="t-jeda">Jeda</button><button id="t-maju">Berikutnya</button><button id="t-tutup">Selesai</button></div></div>
+<div id="tuas" hidden><i></i></div>
+<div id="petunjuk" hidden></div>
+<nav class="kartu" id="mode" aria-label="Cara melihat"><button data-m="udara" aria-pressed="true">Dari udara</button><button data-m="denah" aria-pressed="false">Denah</button><button data-m="jalan" aria-pressed="false">Jalan kaki</button><button data-m="tur" aria-pressed="false">Tur</button></nav>
+<div id="muat">Menyusun model perumahan…</div>
+<script>/*JS*/</script></body></html>
